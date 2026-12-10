@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OldDrivers>
+  <Driver ID="F8340ECE-C950-498D-88CD-DCBABBC604F3" Name="Компьютер" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="ExtServer" Name="Удаленный сервер" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F3485243-2F60-493B-8A4E-338C61EF6581" Name="Рубеж-4A" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="96CDBD7E-29F6-45D4-9028-CF10332FAB1A" Name="Рубеж-2ОП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="02CE2CC4-D71F-4EAA-ACCC-4F2E870F548C" Name="Водолей" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F966D47B-468D-40A5-ACA7-9BE30D0A3847" Name="МС-3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="{868ED643-0ED6-48CD-A0E0-4AD46104C419}" Name="МС-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="{584BC59A-28D5-430B-90BF-592E40E843A6}" Name="УОО-ТЛ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="28A7487A-BA32-486C-9955-E251AF2E9DD4" Name="Рубеж-БИ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E3DAE181-3FEE-40C2-8577-D71F182E0A1C" Name="Рубеж-БИУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B1DF571E-8786-4987-94B2-EC91F7578D20" Name="Рубеж-ПДУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="07BEB3DD-7D14-41F8-B8BC-FE8EDD215762" Name="Рубеж-ПДУ-ПТ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="110E14B5-E219-45BF-90C6-4930E8591D73" Name="МС-КП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CDE8EE4B-129F-46B2-8FF3-AAB46AB399B3" Name="МС-Ш" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6298807D-850B-4C65-8792-A4EAB2A4A72A" Name="Страница" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E486745F-6130-4027-9C01-465DE5415BBF" Name="Индикатор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="7C4B1A3E-BC00-4542-9AB7-061D2AE92BA2" Name="Направление" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="145B6D5B-FD19-4E1F-8ED3-70923A11232B" Name="Направление" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4A60242A-572E-41A8-8B87-2FE6B6DC4ACE" Name="РМ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="33A85F87-E34C-45D6-B4CE-A4FB71A36C28" Name="МПТ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1E045AD6-66F9-4F0B-901C-68C46C89E8DA" Name="ИП-64" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="799686B6-9CFA-4848-A0E7-B33149AB940C" Name="ИП-29" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="37F13667-BC77-4742-829B-1C43FA404C1F" Name="ИП-64К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DBA24D99-B7E1-40F3-A7F7-8A47D4433392" Name="АМ-1П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CD7FCB14-F808-415C-A8B7-11C512C275B4" Name="КО" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E8C04507-0C9D-429C-9BBE-166C3ECA4B5C" Name="КЗ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1909EBDF-467D-4565-AD5C-CD5D9084E4C3" Name="КУА" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2F875F0C-54AA-47CE-B639-FE5E3ED9841B" Name="КнВклШУЗ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="032CDF7B-6787-4612-B3D1-03E0D3FD2F53" Name="КнВыклШУЗ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="935B0020-889B-4A94-9563-EC0E4127E8E3" Name="КнРазблАвт" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="641FA899-FAA0-455B-B626-646E5FBE785A" Name="ИПР" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="EFCA74B2-AD85-4C30-8DE8-8115CC6DFDD2" Name="АМ-1О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="AF05094E-4556-4CEE-A3F3-981149264E89" Name="НС" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8BFF7596-AEF4-4BEE-9D67-1AE3DC63CA94" Name="ПН" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="68E8E353-8CFC-4C54-A1A8-D6B6BF4FD20F" Name="ЖН" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="ED58E7EB-BA88-4729-97FF-427EBC822E81" Name="Компрессор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8AFC9569-9725-4C27-8815-18167642CA29" Name="ДН" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="40DAB36C-2353-4BFD-A1FE-8F542EC15D49" Name="НКУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D8997F3B-64C4-4037-B176-DE15546CE568" Name="АМ-1П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2D078D43-4D3B-497C-9956-990363D9B19B" Name="МРО-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4935848F-0084-4151-A0C8-3A900E3CB5C5" Name="ШУЗ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F5A34CE2-322E-4ED9-A75F-FC8660AE33D8" Name="АМ-1Т" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="043FBBE0-8733-4C8D-BE0C-E5820DBF7039" Name="МДУ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="05323D14-9070-44B8-B91C-BE024F10E267" Name="Выход" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="AB3EF7B1-68AD-4A1B-88A8-997357C3FC5B" Name="МРК-30" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D57CDEF3-ACBC-4773-955E-22A1F016D025" Name="РПИ-Р" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CFD407D1-5D19-43EC-9650-A86EC4422EC6" Name="ИП-64Р" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="713702A8-E3A1-4328-9A43-DE9CB5167133" Name="МРО-2М" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6636AF15-F8D7-44F8-8AA3-62DA77B41B42" Name="ШУВК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8DA221DE-A2BF-4C71-AE63-B9C1E2CA024B" Name="Вентилятор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8A18E2E6-7ED7-4D3F-8DFA-1E042671F072" Name="Клапан" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3268E93C-A532-4CB1-A60A-FA95713EE1BD" Name="ШУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="80141D2F-0863-49A4-A49E-EF7A5C2B798D" Name="ИВЭПР-А" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C6A963F8-9F89-48E7-A492-77F7BD6E7892" Name="ШУВ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="524505D6-0734-4812-9903-034E65E4ADCB" Name="Линия" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="12AC9AAF-0A77-447D-BE5B-367D3CF1D292" Name="Линия" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="06B94D5B-ADB1-4285-9BBB-B014706BD51E" Name="УДП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E495C37A-A414-4B47-AF24-FEC1F9E43D86" Name="АМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A15D9258-D5B5-4A81-A60A-3C9A308FB528" Name="АМП-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="EA5F5372-C76C-4E92-B879-0AFA0EE979C7" Name="РМ-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="15E38FA6-DC41-454B-83E5-D7789064B2E1" Name="РМ-3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3CB0E7FB-670F-4F32-8123-4B310AEE1DB8" Name="РМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A7C09BA8-DD00-484C-8BEA-245F2920DFBB" Name="РМ-5" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CD0E9AA0-FD60-48B8-B8D7-F496448FADE6" Name="MC-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FDECE1B6-A6C6-4F89-BFAE-51F2DDB8D2C6" Name="MC-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F36B2416-CAF3-4A9D-A7F1-F06EB7AAA76E" Name="Канал" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="780DE2E6-8EDD-4CFA-8320-E832EB699544" Name="Канал" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="7CED3D07-C8AF-4141-8D3D-528050EEA72D" Name="USB Рубеж-4A" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4A3D1FA3-4F13-44D8-B9AD-825B53416A71" Name="USB Водолей" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="39DBC715-C4B5-4AE6-A809-4F214BBBD6C1" Name="USB Рубеж-2ОП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6C7D922E-CBBF-4E26-9756-EB5D58144E9E" Name="Ethernet" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4D420274-8311-44AB-B38A-89EE592F5107" Name="МС-Е" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="519725D3-0FD7-464D-B3D1-38947CB65236" Name="Рубеж-2ОП3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="BF8DF360-B299-4A3D-802A-E7715804688B" Name="USB Рубеж-2ОП3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A9F5AD69-C0DE-4360-B2E6-DA8F7552441E" Name="Рубеж-Мастер" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="098B53C8-D914-47C2-B748-F8AC90EE4D0A" Name="КАУ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2F9CDB5E-E24D-4C2E-86BE-43B529C9E4F3" Name="КАУ-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CEF05EF4-1D3E-41AC-AA76-9B8441A8C1D1" Name="РМ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A371CA68-F674-48A4-B30B-C917CD5F1A7D" Name="МПТ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D5FBB1E8-AF28-4279-A1BE-640D1691C3F4" Name="ИП-64" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="9CA536C5-F716-41ED-B3BD-6BDD315CB1D8" Name="ИП-29" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4AC772DE-7A55-4CF3-BDD7-15BF93ECD04D" Name="ИП-64К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1254C02F-A86A-4262-98F5-571FECAB8D10" Name="АМ-1П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B8900106-BBAA-4BD3-8C62-B2009490E276" Name="АМ-1О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FFC34A4B-0262-4463-A200-200F21157093" Name="АМ-1Т" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FBCCCC0C-5109-47B6-AC6C-2BE086697339" Name="ИПР" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D294BA40-B45A-4514-BFE9-6CC12782AD8F" Name="РМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="377A568A-9006-4820-A1EC-4FC2874F622C" Name="МКД" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="178A4C91-2B3E-4A91-898C-839AD37A2D4A" Name="УДП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="41D63AE4-F2CB-4C7C-9442-2600C4A02FAF" Name="АМП-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6684BDB5-6627-4B8E-A5E3-CCD61B0C8D2E" Name="АМП-4о" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="346A1D66-9AE0-402A-AEE4-006AB193919F" Name="АМП-4Т" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F1434A51-FAA3-4F53-9DCB-3BF7C85906D3" Name="АМП-4о" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DDF5F0F4-7942-4D3D-BA96-CEEAA40B550E" Name="Кнопка" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="90240DFA-BC5B-4B2A-B80C-DFC19558AC84" Name="ИМ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="BB9D5B8A-471C-44DF-B000-EBA097B6059F" Name="ШУЗ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="18BAE36B-2887-4E18-8256-30CABF9DA330" Name="РМ-1К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="EF6A4496-7F15-4FDC-9D40-54C80C7A2500" Name="АМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FA99574C-65FB-4B01-AFF6-2BC297EBB3D5" Name="АМ-4О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A5D918AB-09A6-4C68-BBF6-ED1F3D388CF6" Name="АМ-4Т" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="7905CFF8-C154-40D8-B0F0-A16C2A9FD5FB" Name="РМ-1К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="9088111D-E3CE-4BB4-B805-687BB3C1EF7E" Name="КРК-4-БС" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F5961222-9C6A-4359-8F5E-42044889BB12" Name="МДУ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="19B769A4-5DCD-4504-BCB1-CECE40D1943F" Name="Реле" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CD55C728-ADC4-4140-927C-C81DAA15F753" Name="РПИ-Р" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1AE95DB7-25F6-4523-8813-06C43A673F37" Name="ИП-64Р" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DD9E5679-4EB9-4D43-BD56-F1AD0AD4526D" Name="МРО-2М" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="089B0073-F13A-4ADD-A0DB-491E34F53A90" Name="РМ-4К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="7A99921C-34A0-43BC-9E4B-129FE699CC3A" Name="РМ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="9F9E8533-0FB5-44A7-95ED-6427504DCA43" Name="ШУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8FDA5D52-4E2F-495E-9C40-8584C6A5185A" Name="ШУ-ПН" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="995FC052-E816-44F1-87F3-FDCE7EDFC1F8" Name="ШУ-ДН" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="BA5B7D77-1E88-438B-93DE-9E4ADCB9328E" Name="Жокей" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F9A1A1D7-2B46-4606-9777-820577D35040" Name="Вент+УК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="69C93C0F-8A44-4953-B088-AE56A714F42C" Name="ИВЭПР-А" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4A54AEE0-81C0-4E35-B4C7-5A31B8AC29DC" Name="Wiegand" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="72834E60-772C-4F09-BC3B-054DBE698A92" Name="Wiegand" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2495368F-CC16-4059-8B7A-862015340DB1" Name="ИО-ИК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="55BC372E-9D36-47DA-B027-C91CD421CABC" Name="ИЗ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="375B8394-FC13-478D-9CD2-B91E679DE45A" Name="ИО 32920" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="754B2B70-66F7-41A0-B106-FEC80A907927" Name="ОПОП-124" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="691B67BB-8A1B-4FAE-B3B6-F749E4CDB662" Name="ИО 10220-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C88FFFB4-345D-4698-8CC5-53B8B8E8475D" Name="Кодонаборник" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4529DC77D-3BA8-4ED4-AC25-CF7E325CE261" Name="АМП-10-П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E32760A4-3736-41F6-83A1-3CEC8B57B347" Name="АМП-10-О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="53141F8D-7B4B-4284-B3DE-564F97A5CE3F" Name="АМП-10-Т" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="90218187-E709-41E1-AA9B-2AB32D1D9D18" Name="РМ-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3D62E171-C6FE-4C05-A12B-EB03046EAB4A" Name="РМ-1К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2DA28896-FC7D-4F0B-9E9D-260D9EF8E44C" Name="АМП-2-П Ex" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FD76C384-EBA4-4154-ABE7-5AFF182EE524" Name="РМ-1 Ex" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4647E0A7-5214-48DA-A039-68D9F3B045C0" Name="ОПОП-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="131D54D5-BAD1-4775-9146-F503A15D714D" Name="АКП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="38233886-D6CB-4896-962B-F8802593DAC9" Name="ИП 329" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="5B4A12D3-723B-496E-8698-CB8FB4D4B388" Name="МИП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="AFE65387-F52D-4612-86DC-C681DB76B343" Name="МИП-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="42E37F0A-51AC-4F13-8ADD-717557550C79" Name="ШЛ-П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="20086327-92CD-4591-A1CD-73AD142E5BD4" Name="ШЛ-О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A1413B96-D48D-428F-82E2-3C4348A2237E" Name="ИВЭПР-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="9308B1E2-D662-430A-ACE7-468C8D7147C7" Name="ШЛ-О" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="17C6AF22-B57A-47F6-8AEC-E931DE22006B" Name="Фосфор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A7432BA1-23BD-4884-92BB-C093C1E7D0FB" Name="Зебра" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="2B93E733-5B4D-40CD-BF5F-713B9776D849" Name="Рельеф" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F8B38442-06AC-4EFF-BE8F-51AD7A22559E" Name="Формат" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6A7161E6-10ED-4530-B464-5AACB79EACFA" Name="Фортеза" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F1AE9B2F-6D20-4E25-AE95-D20785D3EDC0" Name="Циклоп" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="94A77E89-DE50-443A-A4E9-13CB11A05FF8" Name="Посейдон" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="EB7C56C4-FBA4-4FC9-8842-96D51EB68079" Name="МРК-30-А" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="66425746-CDB2-41F8-B422-D2CA91ACC855" Name="ИПР-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="0B7A0584-3A13-44B9-BB5F-13DDB5E0C7C7" Name="ИПД-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FC767240-0D66-44E0-A4BA-B4AE646D1BDC" Name="ИПТ-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B5FFBE96-A481-4D37-A570-C28C716114BA" Name="МА-Т-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FBEDF2C0-190C-4AED-867E-21834A000139" Name="МА-О-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DF651039-98F9-4DE3-A8EE-934B52D99C57" Name="МА-П-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4691B263-40F5-4F5E-8678-C6873888C6E2" Name="МР-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D1B955BC-A36E-483D-9F07-32FF6F0BB4A1" Name="ОПС-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="7B727CF1-81BE-4995-B5F5-834063E67C11" Name="ОПЗ-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A9E54D2B-2640-49A1-8027-88090A436A9A" Name="ОПК-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E98E0EAB-0476-4A63-9A27-44E5EA256322" Name="ИП-164-К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8AB16267-7E29-42EF-BD7F-AC9E256E4C10" Name="ИП-164" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="56C540EF-6EC2-43DE-9DB1-1A82278C6366" Name="ИП-129" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3FBF533A-9ADF-4016-92C4-7476B3BA4B5E" Name="МИП2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="08A68F81-8059-441B-BD63-636C4AD3538F" Name="Яхонт" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="AC848F6E-1C55-400E-8350-7AAB1F0C952A" Name="Трезор-В04" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D76087A6-1E2F-4C09-AF40-893497B18CD2" Name="МРК-30" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B8B1EBA0-BAB8-4DE6-8E85-62DC6AF9B5C4" Name="ЭВС" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="6B0BCCA7-829A-4189-B419-F6CC2E993591" Name="СХ24" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8F6AF35D-DF1C-480C-9E4C-5FCB752134FB" Name="Ячейка" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F3F4FAA3-F915-4DCF-86A2-9EE20CFE1D7B" Name="АМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="27A561EC-F917-4E5C-8A77-D58E8F715E8C" Name="АМП-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FF19AA8E-BB31-4E95-9AA7-0152CD890C16" Name="АМП-10" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="CCA433D8-C5E2-491F-AB95-A8D49C179DB1" Name="АМП-2 Ex" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A43BC30D-E280-4A03-9C9D-83A00A6FD253" Name="АМП-4-Л" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="52BCA69F-0BCD-4EAB-8BCE-874D3942D9E4" Name="РМ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C71A72CB-B2AF-4DAC-862E-A5071AF94690" Name="РМ-4К" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="0CD7604C-E97E-4774-8CCB-1CDFA7A61AEA" Name="МКД-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="610BAAFD-EF70-4861-8548-0F9354EFC48C" Name="НС" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="36A93A6F-F826-4453-88A5-827632690E3B" Name="КРК-30-АЛС" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A5AFEF4C-097C-4886-8F42-CE0EC27783F9" Name="КП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F3637ABE-D949-4404-9270-E35D986D5893" Name="КТ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1AFA3164-5F7A-46A0-8603-F7A7070AE5E1" Name="Вирт. Рубеж-2ОП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="497D49D6-8190-47FB-B90A-F8BB03B7563F" Name="Вирт. USB Рубеж-2ОП" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8D8F850C-FAD3-43C1-A460-3AEC77B2D5C4" Name="Вирт. Рубеж-2ОП-3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="5845B701-D714-4382-AB8B-999F778639B8" Name="Вирт. USB Рубеж-2ОП-3" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C6D4ED92-493C-4F3E-87C6-730704BD17CA" Name="ЭМСОК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8F51EBD0-3A45-4473-BF1F-3A3A7D6AAD05" Name="МС-Р" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="95C8AE66-4846-4F1E-8DFB-CC6083F4565F" Name="МС-СОНАР" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F184D982-AE06-4B1A-922C-DEEE726BD45E" Name="IP-Камеры" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="RVI_Service" Name="RVI Сервис" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="RVI_Camera" Name="RVI Камера" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="RVI_Channel" Name="Канал" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="RVI_Stream" Name="Поток" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="RVI_Rule" Name="Правило" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_Service" Name="Trassir сервер" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_Camera" Name="Камера" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_Channel" Name="Канал" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_GUI" Name="Интерфейс оператора" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_GUITemplate" Name="Шаблон" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_SIMTZone" Name="SIMT зона" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="Trassir_SIMTBorder" Name="SIMT граница" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="50374E6C-3753-442F-A8F8-73AA86EF8677" Name="RVi-IPC11" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="899C0F61-0E8B-4876-B27B-2E7C8886755C" Name="Реле" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D0BF7A98-427B-4C29-8D97-9FA14D084BEF" Name="Индикатор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="'07520A14-78B1-4BB9-8773-67ABCA875087" Name="EN-54" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="621CEA7E-861F-4AB3-A7DA-D00516E938AD" Name="FAP" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A0AA294D-A5F7-44E9-889A-D944FF80212E" Name="PCU-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D9B1E29B-AB1C-4C17-ABF6-9B3045C1EE90" Name="LAN-1" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A658B583-C403-478D-A61C-44C6D3EF7EEC" Name="NET-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="8073A684-F58F-4397-ACC8-56FC3BA04808" Name="PMU-5" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="4B309430-058E-4E84-B947-206ABBF96359" Name="REL-16" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A5EDEE8A-7E70-435D-8ECA-4CA69924C535" Name="MMI-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="50EABA37-FA9F-49C8-AB7C-57CF4376D0680" Name="RC" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="0166D4E8-60F0-481A-B737-47F4A52528A8" Name="PI" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="95FC7DA4-ACE9-44A5-9B2C-0123ED2B35EB" Name="Прибор Рубеж-КАУ-Элерон" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3CA9A69C-B167-445C-B853-19F6C7F8030C" Name="АМП-2-О Ex" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="44DF2624-7C7D-4265-8603-0641CACA06D6" Name="АМП-2-Т Ex" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DE73E7BB-B65F-4DBF-AF27-10C1CFAC6815" Name="ОПОП-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="1B83A2D3-4B74-4167-834F-4BAD5B22986A" Name="ИОИК-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B01D3B47-4F21-4DD0-85E6-AA9EF11F8E86" Name="ИОПЗ-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C0E040BE-2263-4A54-838E-CBE965E5D1FF" Name="ИОВ-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="629F489D-9D59-48C9-9DF5-65DEAFA9C864" Name="БУ-РК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="A7BB2FD0-0088-49AE-8C04-7D6FA22C79D6" Name="Водолей-2" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C6D4ED92-493C-4F3E-87C6-730704BD17CA" Name="ЭМСОК" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E05EE5B7-8D89-4BF2-933B-9D6E6B0AAB2D" Name="Рубеж-П" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="0E285E9E-3790-446B-B376-21288A5A50B1" Name="Имитатор" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="C707299B-CAE0-46FD-A68A-4E04755332E4" Name="АМТ-4" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="3C4B8739-A1F4-4241-A760-C6B906A19BF0" Name="ППУ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="FD200EDF-94A4-4560-81AA-78C449648D45" Name="АСПТ" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="D63A894A-FE27-48FE-BCA4-4E4150821564" Name="Линия" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="14C45762-547A-46C4-9F06-B149675D1C66" Name="Алгоритм" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="49AB60B4-52B8-4BDC-930D-22FE8BD76B0A" Name="МРК-30 868" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="DED7FE33-C878-4191-800E-CC14CF89CF40" Name="РПИ-Р 868" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="F72D3FF8-927A-476B-A0AB-07CDAF650285" Name="ИП-64Р 868" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="B476541B-5298-4B3E-A9BA-605B839B1011" Name="Рубеж-2AM" Comment="Устройство не поддерживается в данной версии FireSec"/>
+  <Driver ID="E750EF8F-54C3-4B00-8C72-C7BEC9E59BFC" Name="Рубеж-10AM" Comment="Устройство не поддерживается в данной версии FireSec"/>
+</OldDrivers>
